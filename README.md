@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Ann 
 
-<!--
-**pnyakio/pnyakio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a UI/UX Designer with an IT background focused on solving interface problems and creating intuitive digital experiences.
 
-Here are some ideas to get you started:
+## Currently Learning
+- UI/UX Design
+- Interface Design
+- Frontend Fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Figma
+- Wireframing
+- User Flows
+- HTML/CSS
+- Problem Solving
+
+## Featured Projects
+- Retreat Management System
+- Oky UX Design Concepts
+- UI/UX Practice Projects
+
+##  Connect With Me
+- LinkedIn: www.linkedin.com/in/ann-nyakio-
+- Email: nyakioannp@gmail.com
